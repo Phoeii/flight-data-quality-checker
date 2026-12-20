@@ -1,0 +1,4 @@
+yr,mo,carrier,flights,cancelled,diverted,dep_del15,arr_del15,dep_delay_avg_min,arr_delay_avg_min,arr_delay_total_hrs,taxi_out_avg_min,distance_miles_total,carrier_delay_hrs,weather_delay_hrs,nas_delay_hrs,security_delay_hrs,late_aircraft_delay_hrs,error_reasons
+2049,2,AS,9567,103,41,1005,1172,1.07,-2.96,1088.9,14.42,10006524.0,273.2,68.2,276.4,2.1,310.9,Geçersiz yıl: 2049
+2012,-55,F9,6749,1,7,1270,1291,8.25,5.27,1217.9,12.83,6256952.0,272.2,6.1,325.5,0.0,437.1,Geçersiz ay: -55
+2020,8,G4,4917,80,7,607,620,3.64,-0.55,839.3,11.29,4155823.0,325.5,126.9,98.1,3.6,229.3,Tekrarlayan kayıt: 2020-08 G4

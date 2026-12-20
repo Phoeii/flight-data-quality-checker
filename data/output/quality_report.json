@@ -1,0 +1,12 @@
+{
+  "source_file": "flights.csv",
+  "total_rows": 3034,
+  "clean_rows": 3031,
+  "quarantine_rows": 3,
+  "pass_rate_percent": 99.9,
+  "error_breakdown": {
+    "Geçersiz yıl: 2049": 1,
+    "Geçersiz ay: -55": 1,
+    "Tekrarlayan kayıt: 2020-08 G4": 1
+  }
+}
